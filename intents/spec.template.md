@@ -1,15 +1,13 @@
-# SPEC.MD
+# SPEC.md
 
-## Obiettivi
+## Goals
 
-[risultati quantificabili che si vuole raggiungere]
+[Quantifiable results to be achieved]
 
-## Requisiti
+## Requirements
 
-[elenco requisiti funzionali e non funzionali]
+[List of Functional and Non-Functional Requirements]
 
-## Progettazione
+## Design System
 
-%% Lascia vuota questa sezione %%
-
-[includi il diagramma di contesto e componenti]
+[Include C4 diagrams, flowcharts and so on]

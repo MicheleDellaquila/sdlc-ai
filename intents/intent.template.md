@@ -1,19 +1,21 @@
-## Problema
+# INTENT.md
 
-[il problema che si intende risolvere]
+## Problem
 
-## Soluzione
+[The problem to be solved]
 
-[qual'è la soluzione scelta e come implementarla passo passo]
+## Solution
 
-## Utenti target e sistemi coinvolti
+[What is the chosen solution, and how can it be implemented step by step?]
 
-[utenti impattati e sistemi coinvolti(portale, API pubbliche)]
+## Target Users and Systems Involved
 
-## Vincoli
+[Affected users and systems involved (portal, public APIs)]
 
-[vincoli della soluzione, se presenti]
+## Constraints
 
-## Dubbi
+[Constraints on the solution, if any]
 
-[domande da chiarire nel passo successivo]
+## Open Questions
+
+[Questions to be clarified in the next step]
