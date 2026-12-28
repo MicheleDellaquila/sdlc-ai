@@ -1,21 +1,21 @@
-# INTENT.md
+# intent.md
 
 ## Problem
 
-[The problem to be solved]
+- What is the problem to be solved?
 
 ## Solution
 
-[What is the chosen solution, and how can it be implemented step by step?]
+- What is the chosen solution, and how can it be implemented step by step?
 
 ## Target Users and Systems Involved
 
-[Affected users and systems involved (portal, public APIs)]
+- What users and systems are involved (e.g. dashboard, public APIs)?
 
 ## Constraints
 
-[Constraints on the solution, if any]
+- What are the constraints on the solution, if there are any?
 
 ## Open Questions
 
-[Questions to be clarified in the next step]
+- What questions need to be clarified?
