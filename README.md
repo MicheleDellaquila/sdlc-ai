@@ -76,8 +76,8 @@ sdlc-ai/
 ├── .agents/
 │   └── skills/                  # skill sources
 │       ├── grill-me/            # interviews you to sharpen a plan
-│       ├── grilling/            # interview engine used by grill-me
-│       └── retro/               # session retrospective
+│       ├── retro/               # session retrospective
+│       └── writing-for-agents/  # style guide for skills and agent docs
 ├── .claude/
 │   └── skills/                  # symlinks to .agents/skills/* for Claude Code
 ├── .env                         # environment variable template (e.g. CONTEXT7_API_KEY)
@@ -91,7 +91,7 @@ sdlc-ai/
 
 The skills are installed from these repositories and keep their original licenses:
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT): `grill-me`, `grilling`, `retro`
+- [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT): `grill-me` (adapted from `grill-me` and `grilling`), `retro`, `writing-for-agents`
 
 The workflow is based on [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) by Anthropic.
 
