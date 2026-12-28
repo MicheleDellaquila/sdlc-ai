@@ -58,7 +58,7 @@ _Helpers:_ `intents/spec.template.md`, `grill-me`
 
 Claude Code drafts a plan from the spec in plan mode. Before approving it, question the agent: what could this change break? Which step is the riskiest? Which other options did it consider and discard? High-risk changes may need their own intent, depending on the project. Once you approve the plan, the agent writes the code.
 
-_Helpers:_ `intents/plan.template.md`, `antislop-*`, `modern-web-guidance`, Context7
+_Helpers:_ `intents/plan.template.md`, Context7
 
 ### 4. Test → diff + tests
 
@@ -77,9 +77,7 @@ sdlc-ai/
 │   └── skills/                  # skill sources
 │       ├── grill-me/            # interviews you to sharpen a plan
 │       ├── grilling/            # interview engine used by grill-me
-│       ├── retro/               # session retrospective
-│       ├── modern-web-guidance/ # modern HTML, CSS and JS best practices
-│       └── antislop*/           # rules against generic AI output (UI, copy, code, a11y, mobile, pixel)
+│       └── retro/               # session retrospective
 ├── .claude/
 │   └── skills/                  # symlinks to .agents/skills/* for Claude Code
 ├── .env                         # environment variable template (e.g. CONTEXT7_API_KEY)
@@ -94,8 +92,6 @@ sdlc-ai/
 The skills are installed from these repositories and keep their original licenses:
 
 - [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT): `grill-me`, `grilling`, `retro`
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) by the Google Chrome team (Apache-2.0)
-- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) by Miqdad Badjuber (MIT): `antislop`, `antislop-*`
 
 The workflow is based on [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) by Anthropic.
 
