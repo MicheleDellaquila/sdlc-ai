@@ -1,2 +1,9 @@
+# macOS
 .DS_Store
+
+# Environment
 .env.local
+
+# Agent instructions
+.claude/rules/
+CLAUDE.local.md
