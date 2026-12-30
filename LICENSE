@@ -19,3 +19,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Third-party software
+
+The following skills come from https://github.com/mattpocock/skills, some of
+them modified, and are distributed under the same MIT License terms above:
+
+- .agents/skills/grill-me (modified)
+- .agents/skills/retro (modified)
+- .agents/skills/writing-for-agents
+
+Copyright (c) 2026 Matt Pocock
