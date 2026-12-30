@@ -1,12 +1,5 @@
 {
   "skills": {
-    "retro": {
-      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
-      "computedHash": "b8a9784599cae6ee8fcb214ae02ed857a1b36503ea1bc82bbe9fd8c149a87aaf",
-      "skillPath": "skills/engineering/retro/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github"
-    },
     "writing-for-agents": {
       "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
