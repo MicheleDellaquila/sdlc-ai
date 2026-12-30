@@ -35,6 +35,7 @@ stateDiagram
     Design --> Development: new chat
 
     state Development {
+        [*] --> plan
         plan --> plan: review
         plan --> testing
         testing --> deploy
@@ -42,7 +43,7 @@ stateDiagram
     }
 ```
 
-Use `/retro` to analyse your sessions and spend less time reviewing documents. For each new idea or ticket, or incident, create a subfolder in `intents/` that holds its intent, spec and plan
+Use `/retro` to analyse your sessions and spend less time reviewing documents. For each new idea, ticket or incident, create a subfolder in `intents/` that holds its intent, spec and plan:
 
 ```
 intents/
